@@ -1,0 +1,14 @@
+# Livinor AS
+
+- Bransje: Skjønnhetspleie
+- Sted: Kristiansand S
+- E-post: post@livinor.no
+- Telefon: 952 28 846
+
+## Tjenester
+
+- Skjønnhetspleie: Skjønnhetspleie hos Livinor i Kristiansand.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).

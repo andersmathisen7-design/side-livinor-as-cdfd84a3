@@ -1,0 +1,25 @@
+{
+  "name": "Livinor AS",
+  "short_name": "Livinor AS",
+  "description": "Livinor AS driver med skjønnhetspleie i Kristiansand. Les mer om oss, og ring eller send e-post når du vil bestille time.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#35513f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
